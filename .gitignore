@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build
+.next/
+out/
+dist/
+build/
+builds/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Testing
+test.db
+test-results/
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+.DS_Store
+*.log
+tmp/
+
+# Backups
+backups/
+
+# Dev script runtime files
+.pids/
+.logs/
+
+# The owner's own instance and working notes: not part of the project
+CLAUDE.local.md
+local/
+
+# An MCP connection made at project scope (`claude mcp add --scope project`) holds its token in this file
+.mcp.json

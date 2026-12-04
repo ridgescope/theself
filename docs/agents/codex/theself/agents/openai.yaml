@@ -1,0 +1,6 @@
+interface:
+  display_name: "theself"
+  short_description: "Manage theself tasks through MCP tools"
+
+policy:
+  allow_implicit_invocation: true
