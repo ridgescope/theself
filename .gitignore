@@ -44,6 +44,7 @@ backups/
 
 # The owner's own instance and working notes: not part of the project
 CLAUDE.local.md
+AGENTS.local.md
 local/
 
 # An MCP connection made at project scope (`claude mcp add --scope project`) holds its token in this file
